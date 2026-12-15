@@ -1,4 +1,4 @@
-# Web Development Cheat Sheet
+# Web Development Data Sheet
 
 A quick reference for building a website from scratch with **HTML, CSS and JavaScript**. No frameworks or build tools required.
 
